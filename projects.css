@@ -102,6 +102,14 @@ body::before{
     width:100%;
 }
 
+.nav-links a.active{
+    color:#00f5d4;
+}
+
+.nav-links a.active::after{
+    width:100%;
+}
+
 h1{
     margin-top:9rem;
     text-align:center;
